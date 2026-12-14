@@ -2,7 +2,7 @@ name: Native ownership
 
 on:
   push:
-    branches: [master, miyako-script-ownership-audit]
+    branches: [main, miyako-script-ownership-audit]
     paths:
       - '4D Plugin API/**'
       - '4DPlugin.cpp'
